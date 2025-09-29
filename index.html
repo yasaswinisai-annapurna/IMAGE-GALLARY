@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gallery-container">
+    <h2>✨ My Stylish Photo Gallery ✨</h2>
+
+    <!-- Upload Section -->
+    <div class="add-container">
+      <input type="file" id="imgUpload" accept="image/*" multiple>
+      <button onclick="addImages()">➕ Add</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-img" id="lightbox-img" src="">
+    <div class="navigation">
+      <span class="prev" onclick="prevImage()">&#10094;</span>
+      <span class="next" onclick="nextImage()">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
